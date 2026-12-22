@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://pancreass.atabook.org/?page=1">
-    <span style="color:#A7D8F0;">
+    <span style="color:#87a5f4;">
       𝑠𝑖𝑔𝑛 𝑚𝑦 𝑎𝑡𝑎 
     </span>
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://colormytree.me/2026/01M8ZSWFYT6ZDY2KVFE3NJJF6N">
-    <span style="color:#A7D8F0;">
+    <span style="color:#87a5f4;">
       𝑐𝑜𝑙𝑜𝑢𝑟 𝑚𝑦 𝑡𝑟𝑒𝑒 
     </span>
   </a>

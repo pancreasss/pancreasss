@@ -1,6 +1,4 @@
-![](https://64.media.tumblr.com/1ef882f4bad169ca04e0aed73b870498/3789d82ed771b6a8-be/s2048x3072/08a956b69e850f57427f4167d5841bbe751eadbb.pnj)
-<div id="header" align="center">
-<a >
+
 <p align="center">
   <a href="https://pancreass.atabook.org/?page=1">
     <span style="color:#87a5f4;">

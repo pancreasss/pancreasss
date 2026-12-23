@@ -1,5 +1,4 @@
-![](https://64.media.tumblr.com/ea1092428f6a7cbaa66bd87021510578/22470d41f59c93c8-d3/s1280x1920/8aa2d102c24ab206b977c482624063d0612f2abe.pnj)
-![](https://komarev.com/ghpvc/?username=paradisekisse&label=★&base=1000)
+![](https://64.media.tumblr.com/1ef882f4bad169ca04e0aed73b870498/3789d82ed771b6a8-be/s2048x3072/08a956b69e850f57427f4167d5841bbe751eadbb.pnj)
 <div id="header" align="center">
 <a >
 <p align="center">
@@ -15,7 +14,7 @@
     </span>
   </a>
 </p>
-
+  
   ![](https://64.media.tumblr.com/ef831449f72508e58c07754ef41499c4/8115609c9b029dcc-5f/s1280x1920/28aa4c05c9a619064d5be49f002e98be2efc5b6b.pnj)
 
 
